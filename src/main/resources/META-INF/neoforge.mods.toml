@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="creepydecorations"
+version="1.0.4-unofficial.1+1.21.1"
+displayName="Creepy Decorations (UNOFFICIAL)"
+logoFile="creepydecorations-icon.png"
+authors="JustErikSK, Satorisek, With Rage Studios"
+description="""Six horror-themed decorative blocks for building atmospheric scenes."""
+[[dependencies.creepydecorations]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.creepydecorations]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

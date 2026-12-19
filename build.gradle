@@ -1,0 +1,14 @@
+plugins { id 'java-library'; id 'net.neoforged.moddev' version '2.0.150' }
+group = 'io.github.justhari01'
+version = '1.0.4-unofficial.1+1.21.1'
+base { archivesName = 'creepydecorations-neoforge' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+ version = '21.1.268'
+ runs { server { server(); programArgument '--nogui' } }
+ mods { creepydecorations { sourceSet sourceSets.main } }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar { from('LICENSE') }
+
+processResources { exclude 'META-INF/mods.toml' }
